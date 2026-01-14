@@ -1,0 +1,7 @@
+This project is going to need the following
+
+1. User profiles
+        * Like Echogallery there will be a general taste profile that updates with use of the app 
+        * There will be an optional, but encouraged, baseline "style" selection test for those who are using the app for the first time
+
+2.  Product display
